@@ -5,3 +5,4 @@
 # :notebook_with_decorative_cover: 보고서
 
 # :page_with_curl: 회의록
+- https://docs.google.com/document/d/1WwruZkwYT7kbtqCgszwkb5riTPIhmEBcgZPPgVM8x5M/edit
