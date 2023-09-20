@@ -1,1 +1,1 @@
-Welcome to the Epimetheus wiki!
+2023 서울시립대학교 컴퓨터과학종합설계 2분반 Epimetheus의 Wiki입니다
