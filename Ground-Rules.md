@@ -72,7 +72,8 @@ transition :=
 
 		ex. JIRA-32 #close #comment “comment input there”
 		
-3. Sprint 회의
+# 기타 Rules
+### Sprint 회의
 - spring 회의 (1~2h)
   - 수요일
 - 회고, 세미나
