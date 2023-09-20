@@ -32,19 +32,34 @@
 - release는 squash&merge
 - hotfix는 merge
 
-# commit, PR, convention
-github에서는 issue 안만들기
-commit의 단위
-구조적 기능 단위
-jira smart commit
-	Notes. 커밋 올리는 사람은 Jira 계정이랑 github 계정이 일치해야함
-         . 물론 권한도 있어야함
+# Commit Convention
+- github에서는 issue 안만들기
+- commit의 단위
+- 구조적 기능 단위
+- JIRA SMART COMMIT
+  - 커밋 올리는 사람은 Jira 계정이랑 github 계정이 일치해야함
+  - 권한도 있어야함
 
-comment :=
-<ignored text> <ISSUE_KEY> <ignored text> #comment <comment>
+### Commit Message Rule
+규칙 : [Task Number] [#Transition Name] #comment "Comment Message" </br>
+`ex) JIRA-32 #FEAT #comment "기능 추가"`
 
-ex. JIRA-32 #comment “input comment here”
+- Task Number는 Jira에 있는 Task 번호
+  - ex) JIRA-32
 
+- Transition Name은 workflow를 일으키는 명령어
+  - FEAT: `Ready -> In Progress` | `In Progress -> In Progress` | `Test -> In Progress` 상태 전이 시
+  - TEST: `In Progress -> Test` | `Test -> Test` 상태 전이 시
+  - BUG FIX: `In Progress -> In Progress` | `Test -> In Progress` 상태 전이 시
+  - DOCS: `Ready -> Done` 상태 전이 시
+  - HOTFIX: `Ready -> Hot Fix` | `Done -> Hot Fix` 상태 전이 시
+
+### 주의사항
+- Task의 상태는 현재까지 완료한 상태
+  => ex) Feat을 진행했다면 In Progress 상태가 된 것임
+
+
+#### 기타
 time :=
 		<ignored text> <ISSUE_KEY> <ignored text> #time <time value> <comment>
 		<time value> := <value> w <value> d <value> h <value> m
