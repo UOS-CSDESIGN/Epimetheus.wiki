@@ -86,7 +86,7 @@ transition :=
 
 ### 기타사항
 - main에 바로 commit은 가능하지만, dev에서는 불가능하다.
-- main에 한 수정사항을 dev로 가져오려면 pull request를 보내야한다.
+- main에 한 수정사항을 dev로 가져오는 건 불가능하다. 하지만 각 파트 admin으로 지정한 (tank3a, CsLsj, jackine08)은 가능하므로 요청하여 해결하도록 한다.
 - 로컬에서 dev를 직접 수정하는건 불가능하다(어짜피 push 안됨)
 - main으로 merge하는 pr은 reviewer가 필요하지 않다.
 		
