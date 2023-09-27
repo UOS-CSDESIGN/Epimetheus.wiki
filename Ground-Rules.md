@@ -83,6 +83,12 @@ transition :=
 - 어떤 개선사항이나 오류를 발견한 경우 : 해당 라인에 Hover하면 생기는 [+] 버튼을 눌러 comment 작성 후 Add Review 클릭
 - 코드에 관련하여 궁금한 사항이 있는 경우 : 해당 라인에 comment작성 후 Add a single comment 클릭
 - 리뷰어는 기존 Rule에 따라 자동 배정됨
+
+### 기타사항
+- main에 바로 commit은 가능하지만, dev에서는 불가능하다.
+- main에 한 수정사항을 dev로 가져오려면 pull request를 보내야한다.
+- 로컬에서 dev를 직접 수정하는건 불가능하다(어짜피 push 안됨)
+- main으로 merge하는 pr은 reviewer가 필요하지 않다.
 		
 # 기타 Rules
 ### Sprint 회의
