@@ -56,8 +56,7 @@
 
 ### 주의사항
 - Task의 상태는 현재까지 완료한 상태
-  => ex) Feat을 진행했다면 In Progress 상태가 된 것임
-
+  => ex) Feat을 진행했다면 In Progress 상태가 된 것임 
 
 #### 기타
 time :=
@@ -71,6 +70,18 @@ transition :=
 		<additional>:=#comment <comment>
 
 		ex. JIRA-32 #close #comment “comment input there”
+
+
+# Pull Request 전략
+### Merge 전략
+- feat등 생성한 브랜치에서 dev로 보낼 때 : Rebase
+- dev에서 main으로 보낼 때 : Squash & Merge
+- main등 다른 브랜치에서 pull 해올 때 : Merge
+
+### Review
+- 어떤 개선사항이나 오류를 발견한 경우 : 해당 라인에 Hover하면 생기는 [+] 버튼을 눌러 comment 작성 후 Add Review 클릭
+- 코드에 관련하여 궁금한 사항이 있는 경우 : 해당 라인에 comment작성 후 Add a single comment 클릭
+- 리뷰어는 기존 Rule에 따라 자동 배정됨
 		
 # 기타 Rules
 ### Sprint 회의
