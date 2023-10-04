@@ -76,7 +76,7 @@ transition :=
 ### Merge 전략
 - feat등 생성한 브랜치에서 dev로 보낼 때 : Rebase
 - dev에서 main으로 보낼 때 : Squash & Merge
-  - 이때 PR은 `URL + &template=main_merge_template.md`를 붙여 template을 호출할 수 있음
+  - 이때 PR은 `URL + ?template=main_merge_template.md`를 붙여 template을 호출할 수 있음
 - main등 다른 브랜치에서 pull 해올 때 : Merge
 
 ### Review
